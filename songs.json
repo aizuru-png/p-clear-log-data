@@ -6864,6 +6864,19 @@
         "memo":  ""
     },
     {
+        "id":  4900000000099,
+        "title":  "儚キ戀ノ幻想譚",
+        "level":  49,
+        "chartType":  "EX",
+        "status":  "UNPLAYED",
+        "genre":  "和風歌謡硬核音楽",
+        "bpm":  "175",
+        "notes":  1595,
+        "difficultyIndex":  null,
+        "category":  "HC",
+        "memo":  ""
+    },
+    {
         "id":  5000000000000,
         "title":  "シュレーディンガーの猫",
         "level":  50,
