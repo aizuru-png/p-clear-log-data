@@ -1,8 +1,8 @@
 {
     "schemaVersion":  1,
-    "dataVersion":  11,
-    "updatedAt":  "2026-11-20",
-    "songCount":  555,
+    "dataVersion":  12,
+    "updatedAt":  "2026-11-27",
+    "songCount":  556,
     "songsUrl":  "https://raw.githubusercontent.com/aizuru-png/p-clear-log-data/main/songs.json",
-    "sha256":  "e0279e372f085e81200764d552051238a5fe224014c326c54821679b388093ad"
+    "sha256":  "0910548a546ea34ae04af0aa0224325b6f7a262e5af75adc365f63eed51e4841"
 }
